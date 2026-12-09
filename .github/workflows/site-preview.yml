@@ -1,0 +1,73 @@
+# Profile README: a clickable preview card of zehrabetulcuhadar.github.io (desktop + phone),
+# one card for GitHub's dark theme (night sky) and one for the light theme (day sky).
+# Put this file at .github/workflows/site-preview.yml in the zehrabetulcuhadar/zehrabetulcuhadar repo.
+#
+# Runs:
+#   - every day at 06:15 Istanbul (a new card is committed only when the site really changed),
+#   - when this workflow or scripts/site-preview/ changes (so the first push makes the cards),
+#   - when the site repo sends "site-deployed" (optional, see the note at the end),
+#   - by hand: Actions tab -> Update site preview -> Run workflow.
+# The card goes between <!-- SITE:START --> and <!-- SITE:END --> in README.md.
+# On the first run the markers are added above "My Learning Sky" automatically.
+name: Update site preview
+
+on:
+  schedule:
+    - cron: "15 3 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/site-preview/**"
+      - ".github/workflows/site-preview.yml"
+  repository_dispatch:
+    types: [site-deployed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-preview
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Playwright (Chromium)
+        run: |
+          npm install --no-save --no-package-lock playwright
+          npx playwright install --with-deps chromium
+          pip install --quiet pillow
+      - name: Take the screenshots and frame them
+        run: |
+          mkdir -p "$RUNNER_TEMP/old"
+          cp site-preview/*.png "$RUNNER_TEMP/old/" 2>/dev/null || true
+          node scripts/site-preview/capture.mjs https://zehrabetulcuhadar.github.io site-preview
+      - name: Update the README block
+        run: python3 scripts/site-preview/update_readme.py "$RUNNER_TEMP/old" site-preview
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md site-preview/
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -m "chore: update site preview"
+          # the learning-sky workflow also pushes here; take its commit first if it got in before us
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 5
+          done
+          exit 1
+
+# Optional, for an instant refresh after every site deploy: at the end of the site repo's deploy
+# workflow, add a step that sends repository_dispatch "site-deployed" to this repo with a token
+# that can reach it (the SITE_DISPATCH_TOKEN used by learning-sky already can). Without it the
+# daily run still picks up changes within a day.
