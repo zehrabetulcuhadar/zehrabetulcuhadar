@@ -34,6 +34,14 @@ My personal site: who I am, what I'm learning and what I'm building. The home pa
 <!-- Filled automatically by the site-preview workflow. Do not edit by hand. -->
 <div align="center">
 
+<a href="https://zehrabetulcuhadar.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zehrabetulcuhadar/zehrabetulcuhadar/main/site-preview/preview-dark.png?v=fcc1b705">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zehrabetulcuhadar/zehrabetulcuhadar/main/site-preview/preview-light.png?v=fcc1b705">
+    <img src="https://raw.githubusercontent.com/zehrabetulcuhadar/zehrabetulcuhadar/main/site-preview/preview-dark.png?v=fcc1b705" width="100%" alt="Preview of my personal site zehrabetulcuhadar.github.io on desktop and phone">
+  </picture>
+</a>
+
 **[zehrabetulcuhadar.github.io →](https://zehrabetulcuhadar.github.io/)**
 
 </div>
