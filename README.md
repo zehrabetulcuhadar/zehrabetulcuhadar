@@ -30,22 +30,13 @@
 
 My personal site: who I am, what I'm learning and what I'm building. The home page is a quiet night sky drawn with stars; the full 3D galaxy, where every topic is a planet, lives at **[/galaksi](https://zehrabetulcuhadar.github.io/galaksi/)**.
 
-<!-- SITE:START -->
-<!-- Filled automatically by the site-preview workflow. Do not edit by hand. -->
 <div align="center">
 
-<a href="https://zehrabetulcuhadar.github.io/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zehrabetulcuhadar/zehrabetulcuhadar/main/site-preview/preview-dark.png?v=fcc1b705">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zehrabetulcuhadar/zehrabetulcuhadar/main/site-preview/preview-light.png?v=fcc1b705">
-    <img src="https://raw.githubusercontent.com/zehrabetulcuhadar/zehrabetulcuhadar/main/site-preview/preview-dark.png?v=fcc1b705" width="100%" alt="Preview of my personal site zehrabetulcuhadar.github.io on desktop and phone">
-  </picture>
-</a>
+<a href="https://zehrabetulcuhadar.github.io/"><img src="https://zehrabetulcuhadar.github.io/og.png" width="100%" alt="ZBÇ constellation over a night sky: Zehra Betül Çuhadar, software development specialist. Click to visit the site."></a>
 
 **[zehrabetulcuhadar.github.io →](https://zehrabetulcuhadar.github.io/)**
 
 </div>
-<!-- SITE:END -->
 
 ---
 
