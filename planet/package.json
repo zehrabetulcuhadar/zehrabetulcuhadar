@@ -1,0 +1,22 @@
+{
+  "name": "commit-planet",
+  "private": true,
+  "description": "Turns a GitHub contribution year into a cat-headed planet and records it for the profile README.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "fetch": "node fetch.mjs",
+    "sample": "node sample.mjs",
+    "record": "node record.mjs",
+    "readme": "node readme.mjs",
+    "test": "node --test test/data.test.mjs test/readme.test.mjs",
+    "test:scene": "node --test test/scene.test.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.63.0",
+    "three": "0.170.0"
+  }
+}

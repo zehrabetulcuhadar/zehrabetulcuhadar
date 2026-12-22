@@ -1,0 +1,60 @@
+# Commit planet: turns this year's contributions into the cat planet in README.md.
+# Put this file at .github/workflows/planet.yml in the zehrabetulcuhadar/zehrabetulcuhadar repo.
+#
+# Runs every night at 03:40 UTC (06:40 Istanbul) and by hand: Actions tab -> Commit planet -> Run workflow.
+# It reads the contribution calendar, records a 6-second loop (planet/out/planet.webp + planet.png)
+# and fills the block between <!-- PLANET:START --> and <!-- PLANET:END --> in README.md.
+# The built-in GITHUB_TOKEN reads public contributions. For private ones, add a PLANET_TOKEN secret (optional).
+name: Commit planet
+
+on:
+  schedule:
+    - cron: "40 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: commit-planet
+  cancel-in-progress: false
+
+jobs:
+  planet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: planet
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: planet/package-lock.json
+      - name: Install
+        run: |
+          npm ci
+          npx playwright install --with-deps --only-shell chromium
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - name: Test
+        run: npm test
+      - name: Read contributions
+        env:
+          GITHUB_TOKEN: ${{ secrets.PLANET_TOKEN || secrets.GITHUB_TOKEN }}
+        run: node fetch.mjs "${{ github.repository_owner }}"
+      - name: Record the planet
+        run: node record.mjs
+      - name: Update README
+        run: node readme.mjs --repo "${{ github.repository }}" --branch "${{ github.event.repository.default_branch }}"
+      - name: Commit changes
+        working-directory: .
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md planet/data/planet.json planet/out/planet.webp planet/out/planet.png
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "chore: update commit planet"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1

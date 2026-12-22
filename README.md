@@ -2,7 +2,7 @@
 
 <a href="https://zehrabetulcuhadar.com/"><picture><source media="(prefers-color-scheme: light)" srcset="art/header-light.svg"><img src="art/header-dark.svg" alt="Zehra Betül Çuhadar, Software Development Specialist, Learner and Researcher" width="100%"></picture></a>
 
-<a href="https://zehrabetulcuhadar.com/"><picture><source media="(prefers-color-scheme: light)" srcset="art/buttons/website-light.svg"><img src="art/buttons/website-dark.svg" alt="Website" height="52"></picture></a> <a href="https://zehrabetulcuhadar.com/galaksi/"><picture><source media="(prefers-color-scheme: light)" srcset="art/buttons/galaxy-light.svg"><img src="art/buttons/galaxy-dark.svg" alt="Galaxy" height="52"></picture></a> <a href="https://github.com/zehrabetulcuhadar/learning-sky"><picture><source media="(prefers-color-scheme: light)" srcset="art/buttons/sky-light.svg"><img src="art/buttons/sky-dark.svg" alt="Learning Sky" height="52"></picture></a>
+<a href="https://zehrabetulcuhadar.com/"><picture><source media="(prefers-color-scheme: light)" srcset="art/buttons/website-light.svg"><img src="art/buttons/website-dark.svg" alt="Website" height="52"></picture></a> <a href="https://zehrabetulcuhadar.com/galaxy/"><picture><source media="(prefers-color-scheme: light)" srcset="art/buttons/galaxy-light.svg"><img src="art/buttons/galaxy-dark.svg" alt="Galaxy" height="52"></picture></a> <a href="https://github.com/zehrabetulcuhadar/learning-sky"><picture><source media="(prefers-color-scheme: light)" srcset="art/buttons/sky-light.svg"><img src="art/buttons/sky-dark.svg" alt="Learning Sky" height="52"></picture></a>
 
 </div>
 
@@ -28,9 +28,16 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="art/building-light.svg"><img src="art/building-dark.svg" alt="Now building: Planedaro, a planet workshop library I'm writing. Mix cards, tap to edit, draw your own objects." width="100%"></picture>
 
+<h2><picture><source media="(prefers-color-scheme: light)" srcset="art/titles/planet-light.svg"><img src="art/titles/planet-dark.svg" alt="My Commit Planet" height="44"></picture></h2>
+
+My GitHub contributions, grown into a little planet. The collar is this year's contribution graph, the tree gets a leaf for every active day, and a butterfly joins for every five-day streak. Three quiet days and the cat falls asleep.
+
+<!-- PLANET:START -->
+<!-- PLANET:END -->
+
 <h2><picture><source media="(prefers-color-scheme: light)" srcset="art/titles/website-light.svg"><img src="art/titles/website-dark.svg" alt="My Website" height="44"></picture></h2>
 
-My personal site: who I am, what I'm learning and what I'm building. The home page is a quiet night sky drawn with stars; the full 3D galaxy, where every topic is a planet, lives at **[/galaksi](https://zehrabetulcuhadar.com/galaksi/)**.
+My personal site: who I am, what I'm learning and what I'm building. The home page is a quiet night sky drawn with stars; the full 3D galaxy, where every topic is a planet, lives at **[/galaxy](https://zehrabetulcuhadar.com/galaxy/)**.
 
 <div align="center">
 
