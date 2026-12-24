@@ -30,13 +30,13 @@
 
 <h2><picture><source media="(prefers-color-scheme: light)" srcset="art/titles/planet-light.svg"><img src="art/titles/planet-dark.svg" alt="My Commit Planet" height="44"></picture></h2>
 
-My GitHub contributions, grown into a little planet. The collar is this year's contribution graph, the tree gets a leaf for every active day, and a butterfly joins for every five-day streak. Three quiet days and the cat falls asleep.
+My GitHub contributions, grown into a little planet. The collar is my contribution graph of the last 53 weeks with today in white, the tree gets a leafy twig for every active day this year, and a butterfly joins for every five-day streak. Three quiet days and the cat falls asleep.
 
 <!-- PLANET:START -->
 <!-- Filled automatically by planet/readme.mjs every night. Do not edit by hand. -->
 <div align="center">
 
-<a href="https://github.com/zehrabetulcuhadar/zehrabetulcuhadar/tree/main/planet"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/zehrabetulcuhadar/zehrabetulcuhadar/main/planet/out/planet.png?v=3ea893db55"><img src="https://raw.githubusercontent.com/zehrabetulcuhadar/zehrabetulcuhadar/main/planet/out/planet.webp?v=3ea893db55" alt="My commit planet for 2026: 192 contributions on 17 days, longest streak 6 days. Awake and waiting for the next commit." width="100%"></picture></a>
+<a href="https://github.com/zehrabetulcuhadar/zehrabetulcuhadar/tree/main/planet"><img src="https://raw.githubusercontent.com/zehrabetulcuhadar/zehrabetulcuhadar/planet/planet.svg?v=4883cbf53e" alt="My commit planet for 2026: 192 contributions on 17 days, longest streak 6 days. Awake and waiting for the next commit." width="100%"></a>
 
 <sub>192 contributions · 17 active days · longest streak 6 days</sub>
 

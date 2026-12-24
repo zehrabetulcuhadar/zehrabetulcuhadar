@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Writes a made-up planet.json so the scene and the recording can be tried without a token.
+// Writes a made-up planet.json so the planet can be tried without a token.
 //   node planet/sample.mjs [--asleep] [--out file]
 import { writeFile, mkdir } from 'node:fs/promises';
 import { dirname } from 'node:path';
