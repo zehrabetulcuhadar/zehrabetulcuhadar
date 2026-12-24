@@ -30,7 +30,7 @@
 
 <h2><picture><source media="(prefers-color-scheme: light)" srcset="art/titles/planet-light.svg"><img src="art/titles/planet-dark.svg" alt="My Commit Planet" height="44"></picture></h2>
 
-My GitHub contributions, grown into a little planet. The collar is this year's contribution graph, the tree gets a leaf for every active day, and a butterfly joins for every five-day streak. Three quiet days and the cat falls asleep.
+My GitHub contributions, grown into a little planet. The collar is my contribution graph of the last 53 weeks with today in white, the tree gets a leafy twig for every active day this year, and a butterfly joins for every five-day streak. Three quiet days and the cat falls asleep.
 
 <!-- PLANET:START -->
 <!-- Filled automatically by planet/readme.mjs every night. Do not edit by hand. -->

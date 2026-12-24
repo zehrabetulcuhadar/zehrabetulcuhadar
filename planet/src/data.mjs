@@ -1,4 +1,4 @@
-// Turns GitHub's contribution calendar into planet.json, the small file the scene and the README read.
+// Turns GitHub's contribution calendar into planet.json, the small file the renderer and the README read.
 // Pure functions only: no network, no file system. fetch.mjs and readme.mjs do the I/O.
 
 export const LEVELS = { NONE: 0, FIRST_QUARTILE: 1, SECOND_QUARTILE: 2, THIRD_QUARTILE: 3, FOURTH_QUARTILE: 4 };
@@ -34,7 +34,7 @@ export function parseCalendar(calendar, year) {
   return { year, total, days };
 }
 
-/** Numbers the scene and the README caption use, for one year. */
+/** Numbers the planet and the README caption use, for one year. */
 export function yearStats(days) {
   let active = 0, longest = 0, run = 0, streaks5 = 0;
   for (const [c] of days) {
@@ -100,7 +100,9 @@ export function renderBlock(planet, o) {
     '<!-- Filled automatically by planet/readme.mjs every night. Do not edit by hand. -->',
     '<div align="center">',
     '',
-    `<a href="${o.link}"><picture><source media="(prefers-reduced-motion: reduce)" srcset="${o.poster}?v=${o.version}"><img src="${o.image}?v=${o.version}" alt="${alt}" width="100%"></picture></a>`,
+    o.poster
+      ? `<a href="${o.link}"><picture><source media="(prefers-reduced-motion: reduce)" srcset="${o.poster}?v=${o.version}"><img src="${o.image}?v=${o.version}" alt="${alt}" width="100%"></picture></a>`
+      : `<a href="${o.link}"><img src="${o.image}?v=${o.version}" alt="${alt}" width="100%"></a>`,
     '',
     `<sub>${caption}</sub>`,
     '',
