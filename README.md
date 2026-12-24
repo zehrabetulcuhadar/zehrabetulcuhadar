@@ -36,7 +36,7 @@ My GitHub contributions, grown into a little planet. The collar is my contributi
 <!-- Filled automatically by planet/readme.mjs every night. Do not edit by hand. -->
 <div align="center">
 
-<a href="https://github.com/zehrabetulcuhadar/zehrabetulcuhadar/tree/main/planet"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/zehrabetulcuhadar/zehrabetulcuhadar/main/planet/out/planet.png?v=3ea893db55"><img src="https://raw.githubusercontent.com/zehrabetulcuhadar/zehrabetulcuhadar/main/planet/out/planet.webp?v=3ea893db55" alt="My commit planet for 2026: 192 contributions on 17 days, longest streak 6 days. Awake and waiting for the next commit." width="100%"></picture></a>
+<a href="https://github.com/zehrabetulcuhadar/zehrabetulcuhadar/tree/main/planet"><img src="https://raw.githubusercontent.com/zehrabetulcuhadar/zehrabetulcuhadar/planet/planet.svg?v=4883cbf53e" alt="My commit planet for 2026: 192 contributions on 17 days, longest streak 6 days. Awake and waiting for the next commit." width="100%"></a>
 
 <sub>192 contributions · 17 active days · longest streak 6 days</sub>
 
