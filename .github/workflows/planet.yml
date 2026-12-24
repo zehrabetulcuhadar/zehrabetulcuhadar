@@ -67,7 +67,7 @@ jobs:
           git commit -qm "Commit planet picture"
           git push -fq "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git" planet
       - name: Update README
-        run: node readme.mjs --repo "${{ github.repository }}" --branch "${{ github.event.repository.default_branch }}" --image out/planet.svg --images "https://raw.githubusercontent.com/${{ github.repository }}/planet"
+        run: node readme.mjs --repo "${{ github.repository }}" --branch "${{ github.event.repository.default_branch }}" --image out/planet.svg --images "https://raw.githubusercontent.com/${{ github.repository }}/planet" --link "https://zehrabetulcuhadar.com/en/planet/"
       - name: Commit changes
         working-directory: .
         run: |
