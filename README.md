@@ -33,12 +33,12 @@
 My GitHub contributions, grown into a little planet. The collar is my contribution graph of the last 53 weeks with today in white, the tree gets a leafy twig for every active day this year, and a butterfly joins for every five-day streak. Three quiet days and the cat falls asleep.
 
 <!-- PLANET:START -->
-<!-- Filled automatically by planet/readme.mjs every night. Do not edit by hand. -->
+<!-- Filled automatically by planedaro/commit-planet. Do not edit by hand. -->
 <div align="center">
 
-<a href="https://zehrabetulcuhadar.com/en/planet/"><img src="https://raw.githubusercontent.com/zehrabetulcuhadar/zehrabetulcuhadar/planet/planet.svg?v=4883cbf53e" alt="My commit planet for 2026: 192 contributions on 17 days, longest streak 6 days. Awake and waiting for the next commit." width="100%"></a>
+<a href="https://zehrabetulcuhadar.com/en/planet/"><img src="https://raw.githubusercontent.com/zehrabetulcuhadar/zehrabetulcuhadar/planet/planet.svg?v=6d5570d31c" alt="My commit planet for 2026: 212 contributions on 18 days, longest streak 6 days. 1-day streak right now." width="100%"></a>
 
-<sub>192 contributions · 17 active days · longest streak 6 days</sub>
+<sub>212 contributions · 18 active days · longest streak 6 days</sub>
 
 </div>
 <!-- PLANET:END -->
