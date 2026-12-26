@@ -36,9 +36,9 @@ My GitHub contributions, grown into a little planet. The collar is my contributi
 <!-- Filled automatically by planedaro/commit-planet. Do not edit by hand. -->
 <div align="center">
 
-<a href="https://zehrabetulcuhadar.com/en/planet/"><img src="https://raw.githubusercontent.com/zehrabetulcuhadar/zehrabetulcuhadar/planet/planet.svg?v=c3b67e9a45" alt="My commit planet for 2026: 248 contributions on 18 days, longest streak 6 days. 1-day streak right now." width="100%"></a>
+<a href="https://zehrabetulcuhadar.com/en/planet/"><img src="https://raw.githubusercontent.com/zehrabetulcuhadar/zehrabetulcuhadar/planet/planet.svg?v=404015dfa3" alt="My commit planet for 2026: 279 contributions on 20 days, longest streak 6 days. 3-day streak right now." width="100%"></a>
 
-<sub>248 contributions · 18 active days · longest streak 6 days</sub>
+<sub>279 contributions · 20 active days · longest streak 6 days</sub>
 
 </div>
 <!-- PLANET:END -->
